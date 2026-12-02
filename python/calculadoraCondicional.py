@@ -14,12 +14,43 @@ while True:
 
     opcion = input("Elige una opición: ")
 
-    if opicion == "1":
+    if opcion == "1":
         num1 = input("Ingresa el primer número: ")
         num1 = int(num1)
         num2 = input("Ingresa el segundo número: ")
         num2 = int(num2)
         print("El resultado de la suma es: ", num1+num2)
 
-    elif opcion == "2"
-        num1 = input("Ingresa el primer número")
+    elif opcion == "2":
+        num1 = input("Ingresa el primer número: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número: ")
+        num2 = int(num2)
+        print("El resultado de la resta es:",num1-num2)
+
+    elif opcion == "3":
+        num1 = input("Ingresa el primer número: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número: ")
+        num2 = int(num2)
+        print("El resultado de la multiplicación es:",num1*num2)
+    elif opcion == "4":
+        num1 = input("Ingresa el primer número: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo número: ")
+        num2 = int(num2)
+        print("El resultado de la división es:",num1/num2)
+
+    elif opcion == "5":
+        print("Gracias por usar la calculadora")
+        break
+
+    else:
+        print("Opción incorrecta. Intenta nuebamente") 
+
+
+    print("=============================")
+    print("       ¡HASTA PRONTO! ")
+    print("=============================")
+
+    
